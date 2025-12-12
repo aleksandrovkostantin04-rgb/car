@@ -1,0 +1,104 @@
+.box{
+width: 1000px;
+height: 700px;
+margin: 0 auto;
+border: 20px solid black;
+}
+.road{
+width: 1000px;
+height: 400px;
+background: gray;
+position: absolute;
+top: 330px;
+left:260px;
+}
+.sky{
+width: 1000px;
+height: 300px;
+background: lightblue;
+
+}
+.s{
+width: 100px;
+height: 200px;
+background: black;
+position: absolute;
+top: -250px;
+left: 500px;}
+.fuckts{
+width: 20px;
+height: 50px;
+background: rgb(255, 255, 255);
+position: absolute;
+top: -50px;
+left: 550px;
+}
+.circle{
+width: 30px ;
+height: 30px;
+background: red;
+border-radius: 100%;
+position: absolute;
+top: -230px;
+left: 530px;
+animation:opacity 5s infinite;
+}
+.circle2{
+width: 30px ;
+height: 30px;
+background: rgb(255, 247, 0);
+border-radius: 100%;
+position: absolute;
+top: -180px;
+left: 530px;
+animation: alternate 5s infinite;
+}
+.circle3{
+width: 30px ;
+height: 30px;
+background: rgb(68, 255, 0);
+border-radius: 100%;
+position: absolute;
+top: -130px;
+left: 530px;
+animation: step-end 5s infinite;
+}
+.car{
+width: 250px;
+height: 250px;
+animation: move 5s infinite;
+}
+@keyframes move{
+0%{ position: absolute; top: 0; left: 0;}
+25%{ position: absolute; top: 0; left: 700px;}
+50%{ position: absolute; top: 200px; left: 700px;}
+75%{ position: absolute; top: 200px; left: 0;}
+100%{ position: absolute; top: 0; left: 0;}
+}
+@keyframes opacity{
+0%{ opacity: 0;}
+25%{ opacity: 0;}
+50%{ opacity: 0;}
+75%{ opacity: 1;}
+100%{ opacity: 1;}
+
+}
+@keyframes alternate{
+0%{ opacity: 0;}
+25%{ opacity: 1;}
+50%{ opacity: 0;}
+75%{ opacity: 1;}
+100%{ opacity: 0;}
+
+
+}
+@keyframes step-end{
+0%{ opacity: 1;}
+25%{ opacity: 1;}
+50%{ opacity: 1;}
+75%{ opacity: 0;}
+100%{ opacity: 0;}
+
+
+
+}
